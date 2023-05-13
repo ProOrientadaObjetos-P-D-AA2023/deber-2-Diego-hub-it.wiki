@@ -38,3 +38,28 @@ Cuando se crea una variable de tipo Coche, realmente se está instanciando un ob
 **_print(c2.ruedas)_**
 
 **_4_**
+
+c1 y c2 son objetos, objetos cuya clase es Coche. Ambos objetos pueden acelerar y frenar, porque su clase define estas operaciones y tienen un color, porque la clase Coche también define este dato. Lo que ocurre es que c1 es de color rojo, mientras que c2 es de color azul.
+
+## CONSTRUCTORES EN PYTHON
+Para crear un objeto de una clase determinada, es decir, instanciar una clase, se usa el nombre de la clase y a continuación se añaden paréntesis (como si se llamara a una función).
+
+**_obj = MiClase()_**
+
+El ejemplo anterior crea una nueva instancia de la clase MiClase y asigna dicho objeto a la variable obj. Esto crea un objeto vacío, sin estado.
+
+Sin embargo, hay clases (como la clase Coche) que deben o necesitan crear instancias de objetos con un estado inicial.
+
+Esto se consigue implementando el método especial __init__(). Este método es conocido como el constructor de la clase y se invoca cada vez que se instancia un nuevo objeto.
+
+El método __init__() establece un primer parámetro especial que se suele llamar self. Pero puede especificar otros parámetros siguiendo las mismas reglas que cualquier otra función.
+
+Un ejemplo del caso, el constructor de la clase coche es el siguiente:
+
+**_def __init__(self, color, aceleracion):_**
+
+    **_self.color = color_**
+
+    **_self.aceleracion = aceleracion_**
+
+    **_self.velocidad = 0_**
